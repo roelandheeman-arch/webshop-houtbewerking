@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Houtbewerking Guido Heeman</title>
+  <style>
+    :root {
+      --linnen: #F9F6F0;
+      --espresso: #2C2621;
+      --zacht-zand: #E6DCD0;
+      --bijschrift: #63584E;
+      --terracotta: #B5651D;
+      --terracotta-hover: #965114;
+      --wit: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--espresso);
+      background: var(--linnen);
+      line-height: 1.6;
+    }
+
+    header,
+    main section,
+    footer {
+      padding: 1.5rem;
+    }
+
+    header {
+      background: var(--linnen);
+      border-bottom: 1px solid var(--zacht-zand);
+    }
+
+    header .naam {
+      margin: 0;
+      font-size: 1.1rem;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0.75rem 0 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.25rem;
+    }
+
+    nav a {
+      color: var(--espresso);
+      text-decoration: none;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      text-decoration: underline;
+    }
+
+    .hero {
+      background: var(--linnen);
+    }
+
+    .hero h1 {
+      margin: 0 0 0.5rem;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+
+    .hero img {
+      display: block;
+      width: 100%;
+      max-width: 900px;
+      height: auto;
+      margin-top: 1rem;
+      border-radius: 4px;
+    }
+
+    .bijschrift {
+      color: var(--bijschrift);
+      font-size: 0.9rem;
+      margin: 0.4rem 0 0;
+    }
+
+    .zand {
+      background: var(--zacht-zand);
+    }
+
+    section h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.5rem;
+    }
+
+    section p {
+      max-width: 720px;
+      margin: 0 0 0.75rem;
+    }
+
+    .stappen {
+      max-width: 720px;
+      padding-left: 1.25rem;
+    }
+
+    .stappen li {
+      margin-bottom: 0.5rem;
+    }
+
+    .etalage {
+      display: grid;
+      gap: 1.25rem;
+      grid-template-columns: 1fr;
+    }
+
+    .stuk {
+      background: var(--linnen);
+      border-radius: 4px;
+      overflow: hidden;
+      margin: 0;
+    }
+
+    .stuk img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .stuk figcaption {
+      padding: 0.75rem 1rem 1rem;
+    }
+
+    .stuk .naam {
+      display: block;
+      font-weight: bold;
+    }
+
+    .stuk .prijs {
+      display: block;
+      margin-top: 0.2rem;
+    }
+
+    .stuk .beschikbaar {
+      display: block;
+      color: var(--bijschrift);
+      font-size: 0.9rem;
+    }
+
+    .knop {
+      display: inline-block;
+      background: var(--terracotta);
+      color: var(--wit);
+      padding: 0.65rem 1.1rem;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 1rem;
+    }
+
+    .knop:hover,
+    .knop:focus {
+      background: var(--terracotta-hover);
+    }
+
+    footer {
+      background: var(--espresso);
+      color: var(--linnen);
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: var(--linnen);
+    }
+
+    @media (min-width: 640px) {
+      header,
+      main section,
+      footer {
+        padding: 2rem;
+      }
+
+      .hero h1 {
+        font-size: 2.6rem;
+      }
+
+      .etalage {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 960px) {
+      .etalage {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <p class="naam">Houtbewerking Guido Heeman</p>
+    <nav aria-label="Hoofdmenu">
+      <ul>
+        <li><a href="#verhaal">Verhaal</a></li>
+        <li><a href="#werkwijze">Werkwijze</a></li>
+        <li><a href="#etalage">Etalage</a></li>
+        <li><a href="#privacy">Privacy</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="verhaal">
+      <h1>Houtsnijwerk van Guido Heeman</h1>
+      <p>Welkom. Hier vind je de stukken die Guido met de hand snijdt. Elk voorwerp is uniek of in een kleine reeks gemaakt. Bekijk de etalage, reserveer een stuk en haal het op bij Guido.</p>
+      <img src="https://placehold.co/1200x600?text=Hoofdfoto" alt="Hoofdfoto van het houtsnijwerk van Guido Heeman">
+      <p class="bijschrift">Vervang deze foto door een eigen hoofdfoto.</p>
+    </section>
+
+    <section class="zand" id="werkwijze">
+      <h2>Werkwijze</h2>
+      <p>Zo werkt het:</p>
+      <ol class="stappen">
+        <li>Kies een stuk in de etalage.</li>
+        <li>Reserveer het stuk. Het aantal wordt dan met één verlaagd.</li>
+        <li>Je ontvangt een bevestiging met het rekeningnummer en de afhaalinfo.</li>
+        <li>Betaal per overschrijving en haal het stuk op bij Guido.</li>
+      </ol>
+      <p class="bijschrift">Betalen gebeurt per overschrijving. Er worden geen adressen of kaartgegevens bewaard.</p>
+    </section>
+
+    <section id="etalage">
+      <h2>Etalage</h2>
+      <div class="etalage">
+
+        <figure class="stuk">
+          <img src="https://placehold.co/600x450?text=Foto+1" alt="Voorbeeld van een houtsnijwerk">
+          <figcaption>
+            <span class="naam">Voorbeeld voorwerp</span>
+            <span class="prijs">€ 00,00</span>
+            <span class="beschikbaar">Beschikbaar: 1</span>
+          </figcaption>
+        </figure>
+
+        <figure class="stuk">
+          <img src="https://placehold.co/600x450?text=Foto+2" alt="Voorbeeld van een houtsnijwerk">
+          <figcaption>
+            <span class="naam">Voorbeeld voorwerp</span>
+            <span class="prijs">€ 00,00</span>
+            <span class="beschikbaar">Beschikbaar: 1</span>
+          </figcaption>
+        </figure>
+
+        <figure class="stuk">
+          <img src="https://placehold.co/600x450?text=Foto+3" alt="Voorbeeld van een houtsnijwerk">
+          <figcaption>
+            <span class="naam">Voorbeeld voorwerp</span>
+            <span class="prijs">€ 00,00</span>
+            <span class="beschikbaar">Beschikbaar: 1</span>
+          </figcaption>
+        </figure>
+
+      </div>
+      <p class="bijschrift">De voorbeelden hierboven zijn tijdelijk. Later komen hier de echte stukken uit de database.</p>
+    </section>
+
+    <section class="zand" id="inloggen">
+      <h2>Inloggen</h2>
+      <p>Log in om stukken te reserveren en je reserveringen te bekijken.</p>
+      <a class="knop" href="#inloggen">Inloggen</a>
+    </section>
+
+    <section id="privacy">
+      <h2>Privacy</h2>
+      <p>We bewaren zo weinig mogelijk gegevens. Gegevens van kopers zijn nooit zichtbaar voor andere bezoekers. De privacyverklaring komt hier later.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; Houtbewerking Guido Heeman</p>
+  </footer>
+
+</body>
+</html>
